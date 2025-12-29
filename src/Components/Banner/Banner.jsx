@@ -6,7 +6,7 @@ import CommonButton from '../CommonButton/CommonButton'
 
 const Banner = () => {
   return (
-    <section id='banner'>
+    <section id='banner' className='bg-[url(/images/bannerBG.png)] bg-no-repeat bg-cover bg-center'>
         <div className="container">
             <div className="banner_row">
                 <div className="banner_text">

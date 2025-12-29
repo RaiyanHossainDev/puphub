@@ -1,8 +1,5 @@
 #banner {
     @apply pt-[151px] pb-[68px];
-    background: url(images/bannerBG.png);
-    background-repeat: no-repeat;
-    background-size: cover;
 }
 .banner_row {
     @apply flex items-center justify-between flex-col-reverse lg:flex-row
